@@ -12,7 +12,7 @@ AI is the science and engineering of creating intelligent machines and software 
 ## Common Applications
 - Virtual assistants (Siri,Alexa)
 - Medical diagnosis support
-- Self-driving vehicles
+- Self-driving vehicle
 - Recommendation systems (Netflix, YouTube)
 
 ## Goals of AI
