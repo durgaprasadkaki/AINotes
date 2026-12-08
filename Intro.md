@@ -9,7 +9,7 @@ AI is the science and engineering of creating intelligent machines and software 
 - Reasons and makes decisions
 - Solves problem
 - Adapts to new situation
-## Common Applications
+## Common Application
 - Virtual assistants (Siri,Alexa)
 - Medical diagnosis support
 - Self-driving vehicle
