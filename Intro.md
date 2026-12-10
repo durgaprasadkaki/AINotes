@@ -5,7 +5,7 @@ Artificial Intelligence (AI) is a branch of computer science that builds systems
 ## Definition
 AI is the science and engineering of creating intelligent machines and software that can perceive, learn, and act.
 ## Key Characteristics
-- Learns from data
+- Learns from dat
 - Reasons and makes decisions
 - Solves problem
 - Adapts to new situation
