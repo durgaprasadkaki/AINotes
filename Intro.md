@@ -13,7 +13,7 @@ AI is the science and engineering of creating intelligent machines and software 
 - Virtual assistants (Siri,Alexa)
 - Medical diagnosis support
 - Self-driving vehicle
-- Recommendation systems (Netflix, YouTube)
+- Recommendation system (Netflix, YouTube)
 
 ## Goals of AI
 - Simulate intelligent behavior
