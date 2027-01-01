@@ -11,7 +11,7 @@ AI is the science and engineering of creating intelligent machines and software 
 - Adapts to new situation
 ## Common Application
 - Virtual assistants (Siri,Alexa)
-- Medical diagnosis support
+- Medical diagnosis suppor
 - Self-driving vehicle
 - Recommendation system (Netflix, YouTube)
 
